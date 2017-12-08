@@ -32,7 +32,9 @@ Fourth is the pin assignments we created
 
 
 2.Design
+
 --Explain your design, include a top-level block diagram
+
 --Separate hardware blocks into different sections (or pages)
   
 In the VHDL code, there are five main part in the code, the first part is the main code, it calling other four subprocedures. The other four coding files under the main part are VGA_SYNC; div_clk2; key_debuce and dis_vga. The div_clk2 file is the code for reducing the frequency, from 50MHz down to 25 MHz, which we used for other subprocedures. The file called key_debuce is the one design for reduce the key to shake off. Next one, Vga_sync file is design for the screen resolution, the size we used here is 640*480. The file called dis_vga is actually design all images and scores to the screen.
@@ -41,6 +43,7 @@ In the main file, we have 4 inputs and 8 outputs and use 4 components to impleme
 
 
 3.Contributions
+
 --Names: Have a separate section (or page) for each group member and clearly explain your contribution to the project
  
 Weiguang Zhao works on three parts, which are the file called VGA_sync; key_debuce and div_clk2. In VGA_sync he writes code about screen resolution, the size we used here is 640*480. The file called key_debuce is design for reduce key to shake off, and make sure that only one signal is transmitted every time the button is pressed. The div_clk2 file is the code for reducing the frequency, from 50MHz down to 25 MHz, which used for other subprocedures. Also, Weiguang combined all sections into main file and connect these parts together make this video game run.
@@ -51,7 +54,9 @@ Jun Qian works on the grading and speed part. He makes the target can move at 3 
  
 
 4.Known Issues (if any)
+
 --Issues: Highlight any known issues you may have or bugs that you were unable to resolve
+
 --Possible Solutions: For each of the issues, try to identify a possible solution
  
 We mentioned the problem about between grading and shooting arrows. During the demonstration the arrows was visually launched when we pressed the button, that is moving from the bottom and stop when the arrow head hit the center point, and it will take about 1.2 seconds in this process, so there has 1.2 seconds delay. But in the game, the code says is does not care about the delay, as the player press the button, if the target is in the shooting range, then the player gets point immediately. The problem showed up if the player shoots the arrow at the most left side of the target then player will get point, but visually, when the arrow run to the endpoint, the target already moved away. So, we haven’t solved this problem for the time being. The delay of the arrow is actually make sense, we tried let the arrow move as quick as possible, but no matter how fast it move, this bug still exist.
@@ -78,6 +83,7 @@ Overall, we built this project based on a lot of self-studies, including many se
 
  
 7.References
+
 --Include any and all references to code you have used from online, and any links that you may have referenced through the project
 
 How to implement clock divider in VHDL, surf, May 4, 2016. used in clock divider:
