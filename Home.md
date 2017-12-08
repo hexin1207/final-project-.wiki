@@ -15,7 +15,9 @@ Here is the images that shows how our project work on the FPGA based on our VHDL
 
 First is the pin we used on the FPGA board
 Key0--reset 
+
 Key1--shoot arrows
+
 Key2--change speeds
 
 Second is the visual effects that are presented--how to play this game
