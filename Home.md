@@ -29,6 +29,9 @@ Third is the top level block diagram we designed
 Fourth is the pin assignments we created
 
 
+
+
+
 2.Design
 
 --Explain your design, include a top-level block diagram
