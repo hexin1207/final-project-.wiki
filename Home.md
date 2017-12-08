@@ -103,6 +103,7 @@ Youtube video “VGA driver from FPGA in VHDL”, daxer, published on Dec 28,201
 https://www.youtube.com/watch?v=eJMYVLPX0no 
 
 How to draw a line on VHDL
+
 https://alteraforum.com/forum/showthread.php?t=32659 
 
 Circuit design and simulation with VHDL; page 317
