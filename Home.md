@@ -73,3 +73,14 @@ Overall, we built this project based on a lot of self studies, including many se
 7. References
 --Include any and all references to code you have used from online, and any links that you may have referenced through the project
 
+How to implement clock divider in VHDL, surf, May 4, 2016. used in clock divider:
+http://surf-vhdl.com/how-to-implement-clock-divider-vhdl/ 
+
+Github Web, vga_test, makestuff,  May 9, 2013 From line 50-64, used in vga_sync;
+https://github.com/makestuff/vga_test/blob/master/vhdl/vga_sync/vga_sync.vhdl  
+
+Youtube video “VGA driver from FPGA in VHDL”, daxer, published on Dec 28,2016
+https://www.youtube.com/watch?v=eJMYVLPX0no 
+
+GitHub website:
+https://github.com/hexin1207/final-project-  
