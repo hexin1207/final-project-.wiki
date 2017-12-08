@@ -92,8 +92,9 @@ Overall, we built this project based on a lot of self studies, including many se
 
 --Include any and all references to code you have used from online, and any links that you may have referenced through the project
 
+
 How to implement clock divider in VHDL, surf, May 4, 2016. used in clock divider:
-http://surf-vhdl.com/how-to-implement-clock-divider-vhdl/ 
+  http://surf-vhdl.com/how-to-implement-clock-divider-vhdl/ 
 
 Github Web, vga_test, makestuff,  May 9, 2013 From line 50-64, used in vga_sync;
 https://github.com/makestuff/vga_test/blob/master/vhdl/vga_sync/vga_sync.vhdl  
@@ -101,3 +102,8 @@ https://github.com/makestuff/vga_test/blob/master/vhdl/vga_sync/vga_sync.vhdl
 Youtube video “VGA driver from FPGA in VHDL”, daxer, published on Dec 28,2016
 https://www.youtube.com/watch?v=eJMYVLPX0no 
 
+How to draw a line on VHDL
+https://alteraforum.com/forum/showthread.php?t=32659 
+
+Circuit design and simulation with VHDL; page 317
+https://books.google.com/books?id=McTxCwAAQBAJ&pg=PA318&lpg=PA318&dq=VHDL+fpga+draw+line+code&source=bl&ots=6cHVh6FnDK&sig=wggKzOZ0rb4Lwdm_6dgCnqDi4t8&hl=en&sa=X&ved=0ahUKEwj98KLKyvnXAhXm24MKHUCnBGU4ChDoAQhBMAU#v=onepage&q=VHDL%20fpga%20draw%20line%20code&f=false 
