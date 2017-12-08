@@ -2,7 +2,8 @@ Welcome to the 287 final-project- wiki!``
 
 Group Member: Xin He, Jun Qian, Weiguang Zhao
 
-1. Introduction
+
+* 1. Introduction
  
 This project is an Archery video game. This game is a single player game. There has an arrow in the middle of the bottom of the screen, each round, the player will have 3 arrows. On screen, there is a circle target on the middle left side of the screen. When the game start, the target is moving from left to the right on the middle line of the screen, and player need to decide what time to shoot arrow. Also, there is only one shooting direction, which is pointing on the center of the screen.  
   	
@@ -11,7 +12,10 @@ There is a scoring rule in this game, each time the arrow hit the target, the pl
 (here is the visual effects that are presented) 
 (here is the pin we used on the FPGA board)
 
-2. Design
+
+
+
+* 2. Design
 --Explain your design, include a top-level block diagram
 --Separate hardware blocks into different sections (or pages)
   
@@ -23,7 +27,10 @@ In the main file, we have 4 inputs and 8 outputs and use 4 components to impleme
 (here is the top level block diagram we designed) 
 (here is the pin assignments we used)
 
-3. Contributions
+
+
+
+* 3. Contributions
 --Names: Have a separate section (or page) for each group member and clearly explain your contribution to the project
  
 Weiguang Zhao works on three parts, which are the file called VGA_sync; key_debuce and div_clk2. In VGA_sync he write code about screen resolution, the size we used here is 640*480. The file called key_debuce is design for reduce key to shake off, and make sure that only one signal is transmitted every time the button is pressed. The div_clk2 file is the code for reducing the frequency, from 50MHz down to 25 MHz, which used for other subprocedures. Also, Weiguang combined all sections into main file and connect these parts together make this video game run.
@@ -32,8 +39,10 @@ Xin He works on output image to screen through VGA. First, she defines the varia
  
 Jun Qian works on the grading and speed part. He makes the target can move at 3 different speeds, every time press button the speeds will increase, after press three times it will return to the initial speeds. Jun also complete the grading program, when the player presses the shoot button, if arrow hit the target then player score a point vice versa. Also, the screen can show the number of remaining arrows, every time when player shoots an arrow, the number of arrows will reduced by one until it reaches to 0. And both counting numbers always shows on the middle of the screen. When the game end that all three arrows are launched, between both counting numbers will show the “game over” words. 
  
+
+
  
-4. Known Issues (if any)
+* 4. Known Issues (if any)
 --Issues: Highlight any known issues you may have or bugs that you were unable to resolve
 --Possible Solutions: For each of the issues, try to identify a possible solution
  
@@ -42,7 +51,9 @@ We mentioned the problem about between grading and shooting arrows. During the d
 One of the solution is do not have the process of arrow moving, when the player press the button, the arrow immediately launched to the target, but this does not make sense. 
 Another solution, make another invisible target after this visible circle target. After the visible target showed up 1.2 seconds, then the invisible target follows and this invisible target would be the grading one. 
  
-5. Intellectual Property
+
+
+* 5. Intellectual Property
 --IP: What is your IP in all of your code? Highlight the code that you have written from scratch
 
 The code on the file dis_vga is our IP, most of the code are written by ourselves, especially in the part of create images of circle target and arrows, also included scores and speed part.
@@ -52,11 +63,14 @@ The code on the file dis_vga is our IP, most of the code are written by ourselve
 Student who helped me in the class: Haidet Andrew
 (He specifically helps us figure out how to code the VGA displacement and included using pin assignments)
  
-6. Conclusion
+
+
+* 6. Conclusion
  
 Overall, we built this project based on a lot of self studies, including many separable knowledges for coding VHDL. As a beginner, we search a lot of information about VHDL on the Internet, also we get some help from other people, like study on YouTube, GitHub and some VHDL guides help us understand what is VGA and how to achieve the effect we want. The great group is the main reason that we can finish this project. We distribute the work to everyone in average, but we still help each other debugging code, learning and understanding new knowledge. 
 
  
-7. References
+
+* 7. References
 --Include any and all references to code you have used from online, and any links that you may have referenced through the project
 
