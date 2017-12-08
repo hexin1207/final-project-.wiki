@@ -10,7 +10,10 @@ This project is an Archery video game. This game is a single player game. There 
   	
 There is a scoring rule in this game, each time the arrow hit the target, the player gets a point, if the player hit the target three times then the player wins. And there has two scores on the screen, left is remaining arrow numbers and right is the score that the player gets. Also, the moving speed of the target can be changed, there have three levels that the player can choose. Through press button to change target’s speed across the screen from slow to fast, every time press button the speeds will increase a little bit. The game ends when all three arrows are launched, and between the two scores will show the “game over”  words. 
  
-(here is the visual effects that are presented) 
+
+![](https://photos.google.com/album/AF1QipNFC4Esqk2tpszI-SuE97Jat5pKwrKKC_WfOiHd/photo/AF1QipP3t4bgX1T6xmMoYGRW0o2l8n1rnGmJ4LrAl8lT)
+(here is the visual effects that are presented--how to play this game) 
+
 (here is the pin we used on the FPGA board)
 
 
