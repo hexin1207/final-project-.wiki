@@ -10,13 +10,15 @@ This project is an Archery video game. This game is a single player game. There 
   	
 There is a scoring rule in this game, each time the arrow hit the target, the player gets a point, if the player hit the target three times then the player wins. And there has two scores on the screen, left is remaining arrow numbers and right is the score that the player gets. Also, the moving speed of the target can be changed, there have three levels that the player can choose. Through press button to change target’s speed across the screen from slow to fast, every time press button the speeds will increase a little bit. The game ends when all three arrows are launched, and between the two scores will show the “game over”  words. 
  
-
+Here is the images that shows how our project work on the FPGA based on our VHDL code:
 (https://photos.app.goo.gl/6HQUcZN0UaTz2Cip1)
-(here is the visual effects that are presented--how to play this game) 
-
-
-(here is the pin we used on the FPGA board--Key0)
-
+First is the visual effects that are presented--how to play this game
+Second is the pin we used on the FPGA board
+Key0--reset 
+Key1--shoot arrows
+Key2--change speeds
+Third is the top level block diagram we designed
+Fourth is the pin assignments we created
 
 
 2.Design
@@ -27,10 +29,6 @@ There is a scoring rule in this game, each time the arrow hit the target, the pl
 In the VHDL code, there are five main part in the code, the first part is the main code, it calling other four subprocedures. The other four coding files under the main part are VGA_SYNC; div_clk2; key_debuce and dis_vga. The div_clk2 file is the code for reducing the frequency, from 50MHz down to 25 MHz, which we used for other subprocedures. The file called key_debuce is the one design for reduce the key to shake off. Next one, Vga_sync file is design for the screen resolution, the size we used here is 640*480. The file called dis_vga is actually design all images and scores to the screen.
 
 In the main file, we have 4 inputs and 8 outputs and use 4 components to implement this game to the screen. And, we separate hardware blocks into 4 sections, respectively are clock divider, key debounce, VGA sync and VGA display. 
-
-
-(here is the top level block diagram we designed) 
-(here is the pin assignments we used)
 
 
 
@@ -92,5 +90,3 @@ https://github.com/makestuff/vga_test/blob/master/vhdl/vga_sync/vga_sync.vhdl
 Youtube video “VGA driver from FPGA in VHDL”, daxer, published on Dec 28,2016
 https://www.youtube.com/watch?v=eJMYVLPX0no 
 
-GitHub website:
-https://github.com/hexin1207/final-project-  
