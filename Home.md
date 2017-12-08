@@ -14,6 +14,7 @@ Here is the images that shows how our project work on the FPGA based on our VHDL
 (https://photos.app.goo.gl/6HQUcZN0UaTz2Cip1)
 
 First is the pin we used on the FPGA board
+
 Key0--reset 
 
 Key1--shoot arrows
